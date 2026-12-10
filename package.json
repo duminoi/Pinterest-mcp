@@ -1,0 +1,27 @@
+{
+  "name": "pinterest-design-mcp",
+  "version": "1.0.0",
+  "description": "MCP server cho AI agent đọc board/pin thiết kế website trên Pinterest qua API v5 chính thức",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  },
+  "type": "module",
+  "bin": {
+    "pinterest-design-mcp": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
